@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crisp — Android 截图与标注</title>
+<meta name="description" content="在 Android 手机或平板上测量间距、提取色值，用标注说清楚画面哪里需要调整。">
+<meta name="theme-color" content="#fffbf5">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../site.css?v=2">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="alternate" hreflang="zh-TW" href="../zh-TW/">
+<link rel="alternate" hreflang="zh-CN" href="../zh-CN/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="ko" href="../ko/">
+</head>
+<body>
+<header><a class="brand" href="./"><img width="42" height="42" src="../assets/icon.png" alt="">Crisp</a>
+<nav aria-label="主菜单">
+<a class="wide" href="#features">功能</a><a href="../privacy/#zh-CN">隐私</a><a class="wide" href="mailto:lutim102030@gmail.com">联系我们</a>
+<details class="languages"><summary><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20"/></svg>简体中文</summary>
+<div>
+<a lang="en" hreflang="en" href="../">English</a>
+<a lang="zh-TW" hreflang="zh-TW" href="../zh-TW/">繁體中文</a>
+<a lang="zh-CN" hreflang="zh-CN" href="../zh-CN/" aria-current="page">简体中文</a>
+<a lang="ja" hreflang="ja" href="../ja/">日本語</a>
+<a lang="ko" hreflang="ko" href="../ko/">한국어</a>
+</div></details></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="platform"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1 18A11 11 0 0 1 23 18Z"/><path stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M7 9 4 4M17 9l3-5"/><g fill="white"><circle cx="7" cy="13.5" r="1.1"/><circle cx="17" cy="13.5" r="1.1"/></g></svg>适用于 Android 13 及更高版本</div>
+<h1>一张截图，<br><em>说清楚细节。</em></h1>
+<p>在 Android 手机或平板上测量间距、提取色值，用标注说清楚画面哪里需要调整。</p>
+<a class="action" href="#features">探索功能<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+</div>
+<figure class="demo" aria-label="互动标注示例">
+<div class="scene">
+<img src="../assets/coast.webp" alt="夕阳下的海湾与灯塔" width="974" height="616">
+<div class="bounds" aria-hidden="true"><span class="size">974 × 616 px</span><i></i><i></i><i></i><i></i></div>
+<svg class="overlay arrow" viewBox="0 0 974 616" aria-hidden="true"><defs><path id="curve" d="M298 389Q401 169 732 205M660 149L735 205 656 261" fill="none" stroke-linecap="round" stroke-linejoin="round"/></defs><use href="#curve" stroke="#fff8ed" stroke-width="29"/><use href="#curve" stroke="#fa6846" stroke-width="18"/></svg>
+<svg class="overlay ruler" viewBox="0 0 974 616" role="img" aria-label="327 px"><path stroke="#fff" stroke-width="12" d="M337 289H664M337 245v88M664 245v88"/><path stroke="#ba3920" stroke-width="6" d="M337 289H664M337 243v92M664 243v92"/><rect x="405" y="251" rx="14" width="190" height="76" fill="#a6321c"/><text x="500" y="302" font-family="monospace" text-anchor="middle" font-size="40" fill="white">327 px</text></svg>
+<svg class="overlay color" viewBox="0 0 974 616" role="img" aria-label="#FFDFA8"><path stroke="#38271e" stroke-width="4" d="M655 209 494 336"/><circle cx="655" cy="209" r="36" stroke="white" stroke-width="9" fill="none"/><circle cx="655" cy="209" r="42" stroke="#38271e" stroke-width="4" fill="none"/><rect x="282" y="316" width="302" height="96" rx="22" fill="#fffaf2"/><circle cx="336" cy="364" r="29" fill="#ffdfa8"/><text x="385" y="380" font-family="monospace" font-size="42" fill="#38271e">#FFDFA8</text></svg>
+</div>
+<figcaption class="tools" role="group" aria-label="试用工具"><label><input type="radio" name="tool" id="arrow" checked><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19Q5 8 20 6M13 2l7 4-4 7"/></svg>箭头</span></label>
+<label><input type="radio" name="tool" id="ruler"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16 16 3l5 5L8 21zM7 12l3 3M10 9l2 2M13 6l3 3"/></svg>标尺</span></label>
+<label><input type="radio" name="tool" id="color"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l10-10 3 3L7 20H4zM11 5l8 8M14 7l4-4q4-2 3 3l-4 4M4 20l-2 2"/></svg>取色</span></label></figcaption>
+</figure></section>
+<section id="features">
+<p class="kicker">功能一览</p><h2>指出问题，也标出差距。</h2>
+<div class="cards">
+<article><h3>圈出重点，标明步骤</h3><p>手动滚动页面，让 Crisp 拼成长截图。加上步骤编号，再用弯曲箭头避开不想遮住的细节。</p>
+<figure><img loading="lazy" src="../assets/workspace-zh-CN.webp" width="1640" height="1025" alt="平板编辑器中的箭头指向灯塔"></figure></article>
+<article><h3>检查颜色与对比度</h3><p>点按像素即可复制 HEX 色值，查看 WCAG 和 APCA 对比度。</p>
+<figure><img loading="lazy" src="../assets/picker-zh-CN.webp" width="610" height="1220" alt="深色模式下手机编辑器的取色结果"></figure></article>
+</div></section>
+<section class="plans">
+<div><div class="kicker">在设备上处理</div><h2>无需注册，<br>没有广告。</h2><p>Crisp 在设备上编辑图片，由你决定导出什么、分享给谁。原图会保留在历史记录中，直到你删除它或新图片将它替换。</p><a class="textlink" href="../privacy/#zh-CN">隐私政策 →</a></div>
+<div><h3>免费编辑</h3><p>截图、测量、标注和对比图片，还能导出循环播放的前后对比 GIF，或重新打开最近 5 张图片。</p><h3>Crisp Pro · 一次买断</h3><p>离线识别文字和条形码、美化背景，在其他应用上方悬浮显示最多 4 张图片，还能重新打开最近 15 张图片。</p></div>
+</section></main>
+<footer><span>Crisp Android 版 · Tim (timlu33)</span><div><a href="mailto:lutim102030@gmail.com">联系我们</a><a href="../privacy/#zh-CN">隐私政策</a></div></footer>
+</body>
+</html>
