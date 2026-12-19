@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crisp — Android 螢幕截圖與標註</title>
+<meta name="description" content="在 Android 手機或平板上量出間距、擷取色碼，用標註說清楚畫面哪裡需要調整。">
+<meta name="theme-color" content="#fffbf5">
+<link rel="icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img width="42" height="42" src="../assets/icon.png" alt="">Crisp</a>
+<nav aria-label="主選單">
+<a class="wide" href="#features">功能</a><a href="../privacy/#zh-TW">隱私權</a><a class="wide" href="mailto:lutim102030@gmail.com">聯絡我們</a>
+<a class="locale" lang="en" href="../"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20"/></svg>English</a></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<div class="platform"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M1 18A11 11 0 0 1 23 18Z"/><path stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M7 9 4 4M17 9l3-5"/><g fill="white"><circle cx="7" cy="13.5" r="1.1"/><circle cx="17" cy="13.5" r="1.1"/></g></svg>適用於 Android 13 以上版本</div>
+<h1>一張截圖，<br><em>說清楚細節。</em></h1>
+<p>在 Android 手機或平板上量出間距、擷取色碼，用標註說清楚畫面哪裡需要調整。</p>
+<a class="action" href="#features">探索功能<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+</div>
+<figure class="demo" aria-label="互動標註範例">
+<div class="scene">
+<img src="../assets/coast.webp" alt="夕陽下的海灣與燈塔" width="974" height="616">
+<div class="bounds" aria-hidden="true"><span class="size">974 × 616 px</span><i></i><i></i><i></i><i></i></div>
+<svg class="overlay arrow" viewBox="0 0 974 616" aria-hidden="true"><defs><path id="curve" d="M298 389Q401 169 732 205M660 149L735 205 656 261" fill="none" stroke-linecap="round" stroke-linejoin="round"/></defs><use href="#curve" stroke="#fff8ed" stroke-width="29"/><use href="#curve" stroke="#fa6846" stroke-width="18"/></svg>
+<svg class="overlay ruler" viewBox="0 0 974 616" role="img" aria-label="327 px"><path stroke="#fff" stroke-width="12" d="M337 289H664M337 245v88M664 245v88"/><path stroke="#ba3920" stroke-width="6" d="M337 289H664M337 243v92M664 243v92"/><rect x="405" y="251" rx="14" width="190" height="76" fill="#a6321c"/><text x="500" y="302" font-family="monospace" text-anchor="middle" font-size="40" fill="white">327 px</text></svg>
+<svg class="overlay color" viewBox="0 0 974 616" role="img" aria-label="#FFDFA8"><path stroke="#38271e" stroke-width="4" d="M655 209 494 336"/><circle cx="655" cy="209" r="36" stroke="white" stroke-width="9" fill="none"/><circle cx="655" cy="209" r="42" stroke="#38271e" stroke-width="4" fill="none"/><rect x="282" y="316" width="302" height="96" rx="22" fill="#fffaf2"/><circle cx="336" cy="364" r="29" fill="#ffdfa8"/><text x="385" y="380" font-family="monospace" font-size="42" fill="#38271e">#FFDFA8</text></svg>
+</div>
+<figcaption class="tools" role="group" aria-label="試用工具"><label><input type="radio" name="tool" id="arrow" checked><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19Q5 8 20 6M13 2l7 4-4 7"/></svg>箭頭</span></label>
+<label><input type="radio" name="tool" id="ruler"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16 16 3l5 5L8 21zM7 12l3 3M10 9l2 2M13 6l3 3"/></svg>量尺</span></label>
+<label><input type="radio" name="tool" id="color"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l10-10 3 3L7 20H4zM11 5l8 8M14 7l4-4q4-2 3 3l-4 4M4 20l-2 2"/></svg>取色</span></label></figcaption>
+</figure></section>
+<section id="features">
+<p class="kicker">功能一覽</p><h2>指出問題，也標出差距。</h2>
+<div class="cards">
+<article><h3>圈出重點，標出步驟</h3><p>手動捲動畫面，讓 Crisp 拼成長截圖。加上步驟編號，再彎曲箭頭避開不想遮住的細節。</p>
+<figure><img loading="lazy" src="../assets/workspace-zh-TW.webp" width="1640" height="1025" alt="平板編輯器裡的箭頭指向燈塔"></figure></article>
+<article><h3>檢查顏色與對比</h3><p>點一下像素，複製 HEX 色碼，同時檢查 WCAG 與 APCA 對比度。</p>
+<figure><img loading="lazy" src="../assets/picker-zh-TW.webp" width="610" height="1220" alt="深色模式下手機編輯器的取色結果"></figure></article>
+</div></section>
+<section class="plans">
+<div><div class="kicker">裝置端處理</div><h2>不用註冊，<br>沒有廣告。</h2><p>Crisp 在裝置上編輯圖片，由你決定匯出內容與分享對象。原圖會保留在歷史紀錄中，直到你刪除或被新圖片取代。</p><a class="textlink" href="../privacy/#zh-TW">隱私權政策 →</a></div>
+<div><h3>免費編輯</h3><p>截圖、量測、標註與疊圖比較，還能匯出循環播放的前後對照 GIF，或重新開啟最近 5 張圖片。</p><h3>Crisp Pro · 一次買斷</h3><p>離線辨識文字與條碼、美化背景、在其他 App 上方釘選最多 4 張圖片，並可重新開啟最近 15 張圖片。</p></div>
+</section></main>
+<footer><span>Crisp Android 版 · Tim (timlu33)</span><div><a href="mailto:lutim102030@gmail.com">聯絡我們</a><a href="../privacy/#zh-TW">隱私權政策</a></div></footer>
+</body>
+</html>
