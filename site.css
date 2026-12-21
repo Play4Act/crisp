@@ -30,3 +30,8 @@ html:not(:lang(en)) .hero em{font:inherit}
 @media(max-width:560px){nav .wide,.languages svg{display:none}.tools{border-radius:16px;padding:5px;gap:2px}.tools span{padding:9px 8px;gap:5px;font-size:12px}.tools svg{width:17px}.size{font-size:12px}.scene{border-radius:10px}.hero{gap:40px}.cards h3{font-size:21px}.cards p{font-size:15px}.hero h1{font-size:clamp(43px,11.5vw,62px)}html:not(:lang(en)) .hero h1{font-size:10.4vw}.policy nav{width:100%;justify-content:space-between;gap:6px}.policy nav a{font-size:12px;padding:8px 0}}
 @media(max-width:380px){.tools span{padding:8px 5px}.tools svg{width:14px}nav{gap:8px;font-size:12px}}
 .cards article+article img{height:100%;object-fit:cover;object-position:bottom}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:30px}
+.hero-actions .action{margin:0;gap:10px}
+.explore{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-size:15px;font-weight:600}
+.explore svg{width:17px}
+@media(max-width:560px){.hero-actions{column-gap:14px}.hero-actions .action{padding-inline:17px}.hero-actions a{font-size:14px}}
